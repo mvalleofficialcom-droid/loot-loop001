@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lootloop Intro & Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Slider Section -->
+    <div class="slider">
+        <div class="slide active">
+            <h1>Welcome to Lootloop</h1>
+            <p>The gamified city where shopping meets fun!</p>
+        </div>
+        <div class="slide">
+            <h1>Earn Points</h1>
+            <p>Complete tasks in stores to earn points and level up.</p>
+        </div>
+        <div class="slide">
+            <h1>Compete on Leaderboard</h1>
+            <p>Show your friends who's the ultimate Lootloop champion!</p>
+        </div>
+        <div class="slide">
+            <h1>Get Real Discounts</h1>
+            <p>Redeem your points for real discounts in stores.</p>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button id="prev">Prev</button>
+        <button id="next">Next</button>
+    </div>
+
+    <!-- Demo Game Section -->
+    <div id="game" class="hidden">
+        <h2>Lootloop City</h2>
+        <p id="playerName">Player: Guest</p>
+        <p id="points">Points: 0</p>
+
+        <div class="stores">
+            <button onclick="enterStore('Candy')">Enter Candy Store</button>
+            <button onclick="enterStore('Toy')">Enter Toy Store</button>
+            <button onclick="enterStore('Clothing')">Enter Clothing Store</button>
+            <button onclick="enterStore('Bank')">Enter Bank</button>
+        </div>
+
+        <h3>Leaderboard</h3>
+        <ul id="leaderboard"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
